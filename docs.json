@@ -1,0 +1,10 @@
+{
+  "name": "deal-win-rate-report",
+  "description": "Ruby CLI and library: win rate overall and by segment from closed deals, with a 95 percent Wilson range, MIT",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
