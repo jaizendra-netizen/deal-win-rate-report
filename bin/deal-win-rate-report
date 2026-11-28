@@ -1,0 +1,11 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require_relative '../lib/deal_win_rate_report'
+
+if ARGV.include?('-h') || ARGV.include?('--help')
+  warn "usage: deal-win-rate-report deals.csv   (columns: stage [won|lost], segment optional; open stages are ignored)\nMore: https://www.onegtmlab.dev/glossary/sales-win-rate"
+  exit 2
+end
+text = ARGV[0] ? File.read(ARGV[0]) : $stdin.read
+print DealWinRateReport.render(DealWinRateReport.from_csv(text))
